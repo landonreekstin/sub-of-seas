@@ -285,3 +285,8 @@ working.** (WIP commits on a branch are fine, see above.) Passing tests is not e
   lines.**
 - Keep this file and `docs/style.md` current. They are how the other person's sessions find
   out what changed.
+
+## Shared learnings (all his apps and games)
+
+On Blaney's PC, read `../SHARED-LEARNINGS.md` before building something new; add a line there when you learn
+something the other projects could use. This project's crosscheck: `docs/shared-learnings-check.md`.
